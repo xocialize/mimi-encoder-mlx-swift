@@ -1,0 +1,17 @@
+## Swift / SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+
+## Downloaded model weights — never commit. Fetch from mlx-community/... per README.
+# Anchored to repo root so it never matches the source dir `Sources/MimiCodecEncoder/Weights/`.
+/weights/
+*.safetensors
+
+## Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+## macOS
+.DS_Store
